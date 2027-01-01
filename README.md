@@ -1,3 +1,3 @@
 # Embodied-Atlas
 Embodied-Atlas
-https://haylion.github.io/embodied-atlas/
+https://haylion.github.io/Embodied-Atlas/
